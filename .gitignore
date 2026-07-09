@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+
+# Azure Functions local config (contains secrets)
+local.settings.json
+
+# SWA CLI
+.swa/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

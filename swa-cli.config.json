@@ -1,0 +1,13 @@
+{
+  "$schema": "https://aka.ms/azure/static-web-apps-cli/schema",
+  "configurations": {
+    "tb-doc-translator": {
+      "appLocation": "web",
+      "apiLocation": "api",
+      "outputLocation": ".",
+      "appDevserverUrl": "",
+      "apiLanguage": "node",
+      "apiVersion": "20"
+    }
+  }
+}
