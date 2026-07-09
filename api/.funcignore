@@ -1,0 +1,6 @@
+*.js.map
+src
+tsconfig.json
+.eslintrc.json
+local.settings.json
+.git*

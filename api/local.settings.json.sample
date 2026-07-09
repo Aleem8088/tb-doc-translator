@@ -1,0 +1,22 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+
+    "TRANSLATOR_ENDPOINT": "https://<your-translator-resource>.cognitiveservices.azure.com",
+    "TRANSLATOR_KEY": "<your-translator-key>",
+    "TRANSLATOR_REGION": "japaneast",
+    "TRANSLATOR_API_VERSION": "2024-05-01",
+
+    "TEXT_TRANSLATOR_ENDPOINT": "https://api.cognitive.microsofttranslator.com",
+
+    "VISION_ENDPOINT": "https://<your-vision-resource>.cognitiveservices.azure.com",
+    "VISION_KEY": "<your-vision-key>",
+
+    "MOCK_TRANSLATION": "false"
+  },
+  "Host": {
+    "CORS": "*"
+  }
+}
